@@ -2,34 +2,44 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Frontend Project</title>
 
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
 </head>
-<body>
+<body class="max-w-6xl mx-auto py-10">
      <div>
-        <input type="text" placeholder="Shearch">
+        <input
+             class="w-full p-4 rounded-lg border border-neutral-300 bg-neutral-100 hover:bg-neutral-200 transition-all duration-500 focus:outline-none focus:ring-2 focus:ring-blue-500" 
+             type="text"
+             placeholder="Search">
      </div>
 
-     <section>
-        <div>
-            <button>Save</button>
-        </div>
+   <div class="flex justify-between items-start gap-20 mt-10">
+        <section class="flex-1 border border-neutral-300 rounded-xl p-7">
+            <div class="flex items-center justify-between">
+                <a class="py-3 px-6 rounded-xl bg-blue-400 text-white" href="https://github.com/dev-sandra1">Profile</a>
+            
+                <button class="py-3 px-6 rounded-xl bg-red-500 text-white">Save</button>
+            </div>
 
-        <div>
-            <img src="https://i.pinimg.com/236x/46/76/ad/4676ad416c3207c1658f09c1d9ec4377.jpg" alt="Image">
-        </div>
+            <div class=" mt-5 h-[650px] w-full flex items-center justify-center overflow-hidden rounded-xl ">
+                <img class="w-auto h-full" src="https://i.pinimg.com/236x/46/76/ad/4676ad416c3207c1658f09c1d9ec4377.jpg" alt="Image">
+            </div>
 
-     </section>
+        </section>
 
-     <section>
-        <img src="https://i.pinimg.com/236x/20/1b/a4/201ba4a9607ae9a5da30349eb55662c7.jpg" alt="Image">
-        <img src="https://i.pinimg.com/474x/85/56/51/8556512b774d5e134174aa2a822be59d.jpg" alt="Image">
-        <img src="https://i.pinimg.com/236x/06/b7/31/06b73163bebe8f1d954533cf26ef1dfb.jpg" alt="Image">
-        <img src="https://i.pinimg.com/474x/7e/cd/f9/7ecdf950e1cab91631a3894b1e406168.jpg" alt="Image">
-        <img src="https://i.pinimg.com/236x/f9/11/52/f91152402bad4e5e67a10f680a027a99.jpg" alt="Image">
-        <img src="https://i.pinimg.com/474x/b0/05/6f/b0056fc0dc8235aa8ec3ff734caffcd6.jpg" alt="Image">
-     </section>
+        <section class=" flex-1 grid grid-cols-3 gap-7">
+            <img class="w-auto rounded-xl" src="https://i.pinimg.com/236x/20/1b/a4/201ba4a9607ae9a5da30349eb55662c7.jpg" alt="Image">
+            <img class="w-auto rounded-xl" src="https://i.pinimg.com/474x/85/56/51/8556512b774d5e134174aa2a822be59d.jpg" alt="Image">
+            <img class="w-auto rounded-xl" src="https://i.pinimg.com/236x/06/b7/31/06b73163bebe8f1d954533cf26ef1dfb.jpg" alt="Image">
+            <img class="w-auto rounded-xl" src="https://i.pinimg.com/474x/7e/cd/f9/7ecdf950e1cab91631a3894b1e406168.jpg" alt="Image">
+            <img class="w-auto rounded-xl" src="https://i.pinimg.com/236x/f9/11/52/f91152402bad4e5e67a10f680a027a99.jpg" alt="Image">
+            <img class="w-auto rounded-xl" src="https://i.pinimg.com/474x/b0/05/6f/b0056fc0dc8235aa8ec3ff734caffcd6.jpg" alt="Image">
+        </section>
 
+   </div>
 </body>
 </html>
