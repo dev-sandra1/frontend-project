@@ -1,11 +1,18 @@
 document.addEventListener('DOMContentLoaded', () => {
+
+    const searchBtn = document.querySelector('#search-btn');
+    searchBtn.addEventListener('click',() => {
+        searchImages();
+    });
+    
     searchImages();
 
    
 });
 
  const searchImages = () => {
-        const query ='flowers';
+        const query = document.querySelector('#query').value || 'Nature';
+        
         fetch(`https://api.pexels.com/v1/search?query=${query}&per_page=9&orientation=landscape&size=large`, {
             headers: {
                 Authorization: 'EcZPky6zpH8tov7SnWDH6zv2CIWeV4lxFUckEZcvsCPf6VsMIAz7TjXu'
@@ -28,6 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const displayImages = (urls) =>{
 
         const imgSection = document.querySelector('#img-section');
+        imgSection.innerHTML = '';
         
         urls.forEach(url => {
             
