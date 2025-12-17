@@ -42,7 +42,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const img = document.createElement('img');
             img.src = url;
 
-            img.classList.add('w-auto', 'rounded-xl');
+            img.classList.add('w-auto', 'rounded-xl','cursor-pointer', 'hover:scale-105', 'transition-all', 'duration-500');
             img.addEventListener('click', () => {
                 setPrimaryImage(url);
             });
