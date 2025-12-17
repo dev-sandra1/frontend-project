@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
  const searchImages = () => {
         const query = document.querySelector('#query').value || 'Nature';
-        
+
         fetch(`https://api.pexels.com/v1/search?query=${query}&per_page=9&orientation=landscape&size=large`, {
             headers: {
                 Authorization: 'EcZPky6zpH8tov7SnWDH6zv2CIWeV4lxFUckEZcvsCPf6VsMIAz7TjXu'
@@ -43,7 +43,18 @@ document.addEventListener('DOMContentLoaded', () => {
             img.src = url;
 
             img.classList.add('w-auto', 'rounded-xl');
+            img.addEventListener('click', () => {
+                setPrimaryImage(url);
+            });
 
             imgSection.appendChild(img); 
         });
-    }
+    };
+
+
+    const setPrimaryImage = (url) => {
+        const primaryImg = document.querySelector('#primary-img');
+        primaryImg.src = url;
+        
+      
+    };
